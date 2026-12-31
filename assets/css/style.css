@@ -1115,3 +1115,5 @@ footer{margin-top:0;background:var(--navy-dark);padding:4rem 1.5rem 2.5rem}
 .section-inner>ul{padding-left:1.25rem;line-height:2}
 .section-inner>ul li::marker{color:var(--gold)}
 .section-white[style*="padding-top: 0"]{padding-top:4rem!important}
+.mobile-menu{color:#fff}
+#menu-btn.active span{background:#fff}
